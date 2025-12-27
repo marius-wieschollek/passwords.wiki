@@ -1,8 +1,9 @@
 This guide explains how to migrate the passwords database to a new server.
 
-__Warning:__ The backup restore will overwrite the server secret used by the passwords app.
-It will not be possible to restore previous data unless you have a backup of that data.
+__Warning:__ 
 Restoring a backup deletes the existing data therefore it is not possible to restore multiple backups to one server.
+It will not be possible to restore previous data unless you have a backup of that data.
+In versions prior to 2025.7.0, the backup restore will overwrite the server secret which may break other apps using encryption.
 
 ## With CLI/SSH Access
 1. Log onto your old server and open the Nextcloud directory.
@@ -69,8 +70,8 @@ Upgrade to 2019.8.0.
 If you have access to your database, then you can dump all passwords tables (`passwords_*`). 
 Also dump all entries from `appconfig` where the `appid` is "passwords".
 Then dump all entries from `preferences` where the `appid` is "passwords".
-Export the server secret with OCC Web (`config:system:get secret`) or read it from the config.php.
-Restore all the tables and the server secret on your new Server.
+Export the server secret with OCC Web (`config:system:get passwords.secret` or `config:system:get secret`) or read it from the config.php.
+Restore all the tables and the secret as `passwords.secret` on your new Server.
 
 #### I have no HTTPS/SFTP/FTP access
 If you still have SSH, you can try to move the backups to a new Nextcloud instance with the following command:

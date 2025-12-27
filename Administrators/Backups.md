@@ -10,14 +10,14 @@ The backup settings can be changed on the [admin settings page](./Administrative
 The list below contains all versions of Passwords that introduced new changes to the backup file format.
 While it is possible to read older backups on newer versions of the app, it not possible to read newer backups on older versions of the app.
 
-| App Version | Backup Version |
-| --- | --- |
-| 2018.11.0 | 100, 101 |
-| 2019.1.0 | 100, 101, 102 |
-| 2019.4.0 | 100, 101, 102, 103 |
-| 2019.6.0 | 100, 101, 102, 103, 104 |
-| 2019.7.0 | 100, 101, 102, 103, 104, 105 |
-| 2021.1.0 | 100, 101, 102, 103, 104, 105, 106 |
+| App Version | Backup Version                    |
+|-------------|-----------------------------------|
+| 2018.11.0   | 100, 101                          |
+| 2019.1.0    | 100, 101, 102                     |
+| 2019.4.0    | 100, 101, 102, 103                |
+| 2019.6.0    | 100, 101, 102, 103, 104           |
+| 2019.7.0    | 100, 101, 102, 103, 104, 105      |
+| 2021.1.0    | 100, 101, 102, 103, 104, 105, 106 |
 
 **Note:** Backups will be gzipped automatically if your system supports it.
 Restoring gzipped backups on a system without the PHP-Gzip extension will not work.
