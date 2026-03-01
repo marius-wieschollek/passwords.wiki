@@ -31,7 +31,7 @@ We can only provide LSR builds as long as the automatic conversion is possible s
 | RAM        | 512 MiB                                   | 8 GiB                                                                                         |
 | Disk       | 2 GiB                                     | 64 GiB                                                                                        |
 | Nextcloud  | 33, **32**                                | 32                                                                                            |
-| Webserver  | HTTPS                                     | Nginx 1.25 HTTPS                                                                              |
+| Webserver  | HTTPS                                     | Nginx 1.29.5 HTTPS                                                                            |
 | PECL       | intl                                      | intl, zip, imagick                                                                            |
 | Libraries  |                                           | imagemagick, librsvg, wbritish, wamerican, wngerman, wfrench, wspanish, witalian, wportuguese |
 
