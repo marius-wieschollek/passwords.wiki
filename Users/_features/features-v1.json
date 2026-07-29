@@ -1,53 +1,5 @@
 {
     "server": {
-        "2025.1" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.2" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.3" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.4" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.5" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.6" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.7" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.8" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.9" : {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.10": {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.11": {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
-        "2025.12": {
-            "two-factor-enabled" : false,
-            "two-factor-required": false
-        },
         "2026.1" : {
             "two-factor-enabled" : false,
             "two-factor-required": false
@@ -98,54 +50,6 @@
         }
     },
     "webapp": {
-        "2025.1" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.2" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.3" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.4" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.5" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.6" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.7" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.8" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.9" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.10": {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.11": {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
-        "2025.12": {
-            "first-run-wizard": false,
-            "donate-button"   : true
-        },
         "2026.1" : {
             "first-run-wizard": false,
             "donate-button"   : true
@@ -175,24 +79,34 @@
             "donate-button"   : true
         },
         "2026.8" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
+            "first-run-wizard"  : false,
+            "batch-action-share": true,
+            "website-preview"   : true,
+            "donate-button"     : true
         },
         "2026.9" : {
-            "first-run-wizard": false,
-            "donate-button"   : true
+            "first-run-wizard"  : false,
+            "batch-action-share": true,
+            "website-preview"   : true,
+            "donate-button"     : true
         },
         "2026.10": {
-            "first-run-wizard": false,
-            "donate-button"   : true
+            "first-run-wizard"  : false,
+            "batch-action-share": true,
+            "website-preview"   : true,
+            "donate-button"     : true
         },
         "2026.11": {
-            "first-run-wizard": false,
-            "donate-button"   : true
+            "first-run-wizard"  : false,
+            "batch-action-share": true,
+            "website-preview"   : true,
+            "donate-button"     : true
         },
         "2026.12": {
-            "first-run-wizard": false,
-            "donate-button"   : true
+            "first-run-wizard"  : false,
+            "batch-action-share": true,
+            "website-preview"   : true,
+            "donate-button"     : true
         }
     }
 }
