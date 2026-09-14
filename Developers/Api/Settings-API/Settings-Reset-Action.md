@@ -1,6 +1,10 @@
 The reset action will reset the value of one or more settings to the default.
 This action accepts an array of strings where each value is the name of one setting.
 
+# Contents
+
+[[_TOC_]]
+
 # Version History
 | App Version | Change                                |
 |-------------|---------------------------------------|
@@ -8,12 +12,12 @@ This action accepts an array of strings where each value is the name of one sett
 
 # Endpoints
 ## List Settings POST Endpoint
-#### URL
+### URL
 | Url                       | Method | Description      |
 |---------------------------|--------|------------------|
 | `/api/1.0/settings/reset` | POST   | Resets a setting |
 
-#### Request
+### Request
 This endpoint accepts a JSON formatted request body with an array containing the full name of the settings.
 At least one setting name should be provided as the request is useless otherwise.
 
@@ -30,7 +34,7 @@ At least one setting name should be provided as the request is useless otherwise
 ]
 ```
 
-#### Response
+### Response
 The success status code is `200 Ok`.
 The response is an object with the changed settings.
 The object has the names of the changed settings as the key with the updated setting value as values.

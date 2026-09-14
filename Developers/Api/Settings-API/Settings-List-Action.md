@@ -1,5 +1,9 @@
 The list action returns all settings or the settings within a scope if one is given.
 
+# Contents
+
+[[_TOC_]]
+
 # Version History
 | App Version | Change                                |
 |-------------|---------------------------------------|
@@ -7,12 +11,12 @@ The list action returns all settings or the settings within a scope if one is gi
 
 # Endpoints
 ## List Settings POST Endpoint
-#### URL
+### URL
 | Url                      | Method     | Description                                |
 |--------------------------|------------|--------------------------------------------|
 | `/api/1.0/settings/list` | POST       | Lists settings within the requested scopes |
 
-#### Request
+### Request
 This endpoint accepts a JSON formatted request body with an object with the following properties.
 
 | Arguments | Type  | Default | Required | Description                                                                                                  |
@@ -29,7 +33,7 @@ This endpoint accepts a JSON formatted request body with an object with the foll
 }
 ```
 
-#### Response
+### Response
 The return value is a JSON formatted object with all settings from the requested scopes.
 The object has the names of the requested settings as the key with the current setting value as values.
 
@@ -47,7 +51,7 @@ The object has the names of the requested settings as the key with the current s
 }
 ```
 
-#### Notes
+### Notes
 - If a scope has been specified, only the values of this scope will be returned
 - If the specified scopes do not exist, an empty array will be returned
 - If the scopes property is empty, an empty array will be returned
@@ -55,7 +59,7 @@ The object has the names of the requested settings as the key with the current s
 
 
 ## List Settings GET Endpoint
-#### URL
+### URL
 | Url                      | Method | Description        |
 |--------------------------|--------|--------------------|
 | `/api/1.0/settings/list` | GET    | Lists all settings |
@@ -63,7 +67,7 @@ The object has the names of the requested settings as the key with the current s
 #### Restrictions
 - Nextcloud Authentication **required**
 
-#### Response
+### Response
 The return value is a JSON formatted object with all settings.
 The object has the names of the requested settings as the key with the current setting value as values.
 

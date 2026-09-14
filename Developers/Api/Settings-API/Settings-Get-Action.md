@@ -1,6 +1,10 @@
 The get action retrieves the value of one or more settings.
 This action accepts an array of strings where each value is the name of one setting.
 
+# Contents
+
+[[_TOC_]]
+
 # Version History
 | App Version | Change                                |
 |-------------|---------------------------------------|
@@ -8,12 +12,12 @@ This action accepts an array of strings where each value is the name of one sett
 
 # Endpoints
 ## Get Settings POST Endpoint
-#### URL
+### URL
 | Url                       | Method     | Description                      |
 |---------------------------|------------|----------------------------------|
 | `/api/1.0/settings/get`   | POST       | Returns the value of one setting |
 
-#### Request
+### Request
 This endpoint accepts a JSON formatted request body with an array containing the full name of the settings.
 At least one setting name should be provided as the request is useless otherwise.
 
@@ -27,7 +31,7 @@ At least one setting name should be provided as the request is useless otherwise
 ]
 ```
 
-#### Response
+### Response
 The success status code is `200 Ok`.
 The return value is an object with the requested settings.
 The object has the names of the requested settings as the key with the current setting value as values.

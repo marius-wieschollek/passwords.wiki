@@ -1,21 +1,29 @@
 The preview endpoint returns a jpeg preview image for the given domain.
 
 # Contents
+
 [[_TOC_]]
 
 # Version History
-| App Version | Change                                |
-|-------------|---------------------------------------|
-| 2018.1.0    | Initial introduction of the API       |
+
+| App Version | Change                          |
+|-------------|---------------------------------|
+| 2018.1.0    | Initial introduction of the API |
 
 # Endpoints
+
 ## Website Preview GET Endpoint
+
 #### URL
-| Path                                                        | Method | Session required |
-|-------------------------------------------------------------|--------|------------------|
-| `/api/1.0/service/preview/{domain}/{view}/{width}/{height}` | GET    | no               |
+
+| Path                                                        | Method | Session required | Rate Limit |
+|-------------------------------------------------------------|--------|------------------|------------|
+| `/api/1.0/service/preview/{domain}/{view}/{width}/{height}` | GET    | no               | 10/30s     |
+
+### Request
 
 #### Arguments
+
 | Arguments | Type       | Default   | Required | Description                                                                                                                                          |
 |-----------|------------|-----------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | domain    | string     | -         | yes      | The domain name                                                                                                                                      |
@@ -24,6 +32,7 @@ The preview endpoint returns a jpeg preview image for the given domain.
 | height    | string/int | "360..."  | no       | The height of the resulting image in pixels. Must be a multiple of 10 and between 240 and 1280. If `0` is given, the service will decide the height. |
 
 ###### Range For Width or Height
+
 The `width` and `height` can also be a string which defines a range for the size.
 In this case, the service will attempt to find a size within the given range that fits the actual preview the best.
 
@@ -34,9 +43,12 @@ In this case, the service will attempt to find a size within the given range tha
 | `...TO`     | `...1080`    | A range where the maximum size is 1080px.                               |
 
 #### Restrictions
-- Nextcloud Authentication **required**
 
-#### Response
+- Nextcloud Authentication **required**
+- Rate limit is applied
+
+### Response
+
 The success status code is `200 Ok`.
 This action returns a jpeg image file on success
 
@@ -46,7 +58,8 @@ This action returns a jpeg image file on success
 | 500    | text/html  | Error page            |
 | 502    | text/html  | Error page            |
 
-#### Notes
+### Notes
+
 - If no image can be created, a default image will be used
 - This action is known to be slow if the cache is empty
 - Previews rarely change and can be cached for a long time
