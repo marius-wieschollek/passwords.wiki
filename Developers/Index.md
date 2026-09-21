@@ -62,7 +62,7 @@
    - [NC 32](https://nc32.passwordsapp.org/info.html)
    - [Nightly](https://next.passwordsapp.org/info.html)
 - [Official Bug Tracker](https://github.com/marius-wieschollek/passwords/issues)
-- [Telegram Group for Developers](https://matrix.to/#/#developers:chat.passwordsapp.org)
+- [Matrix Chat](https://chat.passwordsapp.org/#/room/#nextcloud-passwords:chat.passwordsapp.org)
 
 ### More
 - [Libraries & Packages](./Libraries)
