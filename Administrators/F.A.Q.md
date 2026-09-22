@@ -30,7 +30,7 @@ See [Database Repair](./Guides/Maintenance/Database-Repair) for more information
 Some actions like loading favicons, importing passwords or enabling encryption creates many requests and can cause high server load.
 The app provides a server performance preference to clients to prevent too many requests.
 If the automatically determined preference is not right for you, you can set preference with
-`occ config:app:set passwords performance --value=<number>` to a number between 0 and 6.
+`occ config:app:set passwords performance --type=int --value=<number>` to a number between 0 and 6.
 0 would be very low performance, 5 high performance and 6 removes any restrictions.
 
 ## How do i make the app look like in the app store?
