@@ -30,6 +30,10 @@ Your app must meet all of the following requirements to be listed:
     
     New apps must support [client side encryption](./Encryption).
 
+* **AI generated code**
+    
+    Third party apps are free to use AI in any capacity. We just ask you to include a note about the AI usage on your project website/gitlab etc.
+
 
 ## How to list your app
 If you want to have your app listed, please [create a ticket in our issue tracker](https://github.com/marius-wieschollek/passwords/issues/new?assignees=&labels=&projects=&template=03_app_submission.yml&title=%5BNEW+APP%5D%3A+).
