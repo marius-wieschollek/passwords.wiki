@@ -36,7 +36,7 @@ If the automatically determined preference is not right for you, you can set pre
 ## How do i make the app look like in the app store?
 - We use **Besticon** as **Favicon Service**. We recommend [hosting it your self](./Guides/Services/Besticon-Self-Hosting)
 - We use **Pageres** as **Website Preview Service**
-- We use **Imagic** for **Image Rendering**
+- We use **Imagick** for **Image Rendering**
 
 ## How do i use the app on a server without internet access?
 
