@@ -1,5 +1,5 @@
 ### Official
- - [NPM/JS Passwords Client](https://www.npmjs.com/package/passwords-client) - [source](https://git.mdns.eu/nextcloud/passwords-client)
+ - [NPM/JS Passwords Client](https://www.npmjs.com/package/passwords-client) - [source](https://git.mdns.eu/nextcloud-passwords/passwords-client)
 
 
 ### Third Party

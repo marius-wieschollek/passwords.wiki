@@ -13,7 +13,7 @@ Make sure that folders like `.git` are not accessible through your webserver.
 
 #### Clone the wiki to your own server
 ```bash
-git clone https://git.mdns.eu/nextcloud/passwords.wiki.git
+git clone https://git.mdns.eu/nextcloud-passwords/passwords.wiki.git
 cd passwords.wiki
 ```
 The wiki is now cloned to the folder `passwords.wiki`.
@@ -21,7 +21,7 @@ The data for the user handbook is in the subfolder `Users`.
 
 #### Use GitHub
 You can use the [GitHub import](https://github.com/new/import) to clone the wiki to your GitHub account.
-You need to enter the url `https://git.mdns.eu/nextcloud/passwords.wiki.git` and make sure it's public.
+You need to enter the url `https://git.mdns.eu/nextcloud-passwords/passwords.wiki.git` and make sure it's public.
 
 
 ## Update the handbook url

@@ -1,12 +1,15 @@
 If you are attempting to install a release of the passwords app which requires a newer version of PHP or Nextcloud than in use on your server an exception prevents the upgrade.
 
 # Questions
+
 ### But i have the right PHP version installed
+
 Please note that PHP versions differ between the command line, the webserver and even different domains on your webserver.
 Run `php -v` as the the user executing cron command on your server to see which version of php is in use there.
 Look at the "System" section in the Nextcloud admin area to see which version of PHP is used for your webserver.
 
 ### Is it safe to upgrade Nextcloud?
+
 Nextcloud 20.0.4 and before do not check PHP version requirements.
 They will install the latest available version of the app during the upgrade even if it does not work.
 This will leave your Nextcloud stuck in maintenance mode.
@@ -14,41 +17,56 @@ You need to fulfill the PHP minimum requirement before updating Nextcloud.
 Nextcloud 21 and later seem to be not affected by this.
 
 # Compatible versions
+
 **NOTE:** The releases listed here are outdated and do not receive any support anymore!
 
 **NOTE:** Only versions where your PHP version _and_ your Nextcloud version are listed will work on your server.
 
-| PHP Version | Nextcloud Version | App Version | Download                                                                                            |
-|-------------|-------------------|-------------|-----------------------------------------------------------------------------------------------------|
-| 7.1         | 12, 13, 14        | 2018.12.0   | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/7245/artifacts/raw/passwords.tar.gz)      |
-| 7.1         | 15, 16, 17        | 2019.12.1   | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz)      |
-| 7.2         | 16                | 2019.12.1   | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz)      |
-| 7.2         | 17, 18, 19        | 2020.12.4   | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/12403/artifacts/raw/passwords.tar.gz)     |
-| 7.2         | 20, 21            | 2021.12.10  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz) |
-| 7.3         | 17, 18, 19        | 2020.12.4   | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/12403/artifacts/raw/passwords.tar.gz)     |
-| 7.3         | 20, 21, 22        | 2021.12.10  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz) |
-| 7.3         | 23                | 2022.12.11  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz) |
-| 7.4         | 20, 21, 22        | 2021.12.20  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/13229/artifacts/raw/passwords.tar.gz)     |
-| 7.4         | 23, 24            | 2022.12.11  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz) |
-| 7.4         | 25                | 2023.12.10  |                                                                                                     |
-| 8.0         | 23, 24            | 2022.12.21  | [download](https://git.mdns.eu/nextcloud/passwords/-/jobs/14833/artifacts/raw/passwords.tar.gz)     |
-| 8.0         | 25, 26, 27        | 2023.12.20  |                                                                                                     |
-| 8.1         | 25, 26, 27        | 2023.12.30  |                                                                                                     |
-| 8.2         | 25, 26, 27        | 2023.12.30  |                                                                                                     |
+| PHP Version | Nextcloud Version | App Version | Download                                                                                                        |
+|-------------|-------------------|-------------|-----------------------------------------------------------------------------------------------------------------|
+| 7.1         | 12, 13, 14        | 2018.12.0   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/7245/artifacts/raw/passwords.tar.gz)        |
+| 7.1         | 15, 16, 17        | 2019.12.1   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz)        |
+| 7.2         | 13, 14            | 2018.12.0   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/7245/artifacts/raw/passwords.tar.gz)        |
+| 7.2         | 15, 16            | 2019.12.1   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz)        |
+| 7.2         | 17, 18, 19        | 2020.12.4   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/12403/artifacts/raw/passwords.tar.gz)       |
+| 7.2         | 20                | 2021.12.10  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz)   |
+| 7.3         | 15, 16            | 2019.12.1   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz)        |
+| 7.3         | 17, 18, 19        | 2020.12.4   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/12403/artifacts/raw/passwords.tar.gz)       |
+| 7.3         | 20, 21, 22        | 2021.12.10  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz)   |
+| 7.3         | 23                | 2022.12.11  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz)   |
+| 7.4         | 17, 18, 19        | 2020.12.4   | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/12403/artifacts/raw/passwords.tar.gz)       |
+| 7.4         | 20, 21, 22        | 2021.12.10  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz)   |
+| 7.4         | 23, 24            | 2022.12.11  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz)   |
+| 7.4         | 25                | 2023.12.12  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2023.12.2/passwords-lsr-74.tar.gz) |
+| 8.0         | 21, 22            | 2021.12.10  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/13229/artifacts/raw/passwords-lsr.tar.gz)   |
+| 8.0         | 23, 24            | 2022.12.11  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz)   |
+| 8.0         | 25, 26, 27        | 2023.12.22  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2023.12.2/passwords-lsr-80.tar.gz) |
+| 8.0         | 28, 29            | 2024.12.11  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2024.12.1/passwords-lsr-80.tar.gz) |
+| 8.1         | 24                | 2022.12.11  | [download](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/14833/artifacts/raw/passwords-lsr.tar.gz)   |
+| 8.1         | 25, 26, 27        | 2023.12.22  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2023.12.2/passwords-lsr-80.tar.gz) |
+| 8.1         | 28, 29            | 2024.12.11  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2024.12.1/passwords-lsr-80.tar.gz) |
+| 8.2         | 26, 27            | 2023.12.22  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2023.12.2/passwords-lsr-80.tar.gz) |
+| 8.2         | 28, 29            | 2024.12.11  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2024.12.1/passwords-lsr-80.tar.gz) |
+| 8.3         | 28, 29            | 2024.12.11  | [download](https://git.mdns.eu/api/v4/projects/45/packages/generic/passwords/2024.12.1/passwords-lsr-80.tar.gz) |
 
-In case this list is incomplete and does not list your version of Nextcloud, you can check the list in the [official appstore](https://apps.nextcloud.com/apps/passwords/releases) for a compatible version.
+In case this list is incomplete and does not list your version of Nextcloud, you can check the list in the [official appstore](https://apps.nextcloud.com/apps/passwords/releases) for a
+compatible version.
 
 # Downgrade the app
+
 If you have already attempted to upgrade to an incompatible version of the app, you can still downgrade to the latest compatible version manually.
 You need command line access or file access to the installation folder of your Nextcloud for this
 
 ### Via the command line
+
 ##### Determine your "currently installed" version
+
 1. Open the base folder of your Nextcloud installation
 2. Run `php ./occ config:app:get passwords installed_version`
 3. Continue with the correct steps based on the version number
 
 ##### If the result is the previous version number
+
 Example: You tried to upgrade _from_ 2020.12.1 and the result of the previous command _is_ 2020.12.1.
 
 1. Open the apps or custom_apps folder where the passwords app is installed
@@ -61,6 +79,7 @@ Example: You tried to upgrade _from_ 2020.12.1 and the result of the previous co
 8. Run `php ./occ maintenance:mode --off` if your Nextcloud is stuck in maintenance mode
 
 ##### The result is the version number of the upgrade
+
 Example: You tried to upgrade from 2020.12.1 _to_ 2021.1.0 and the result of the previous command _is_ 2021.1.0.
 
 1. Open the apps or custom_apps folder where the passwords app is installed
@@ -74,12 +93,15 @@ Example: You tried to upgrade from 2020.12.1 _to_ 2021.1.0 and the result of the
 9. Run `php ./occ maintenance:mode --off` if your Nextcloud is stuck in maintenance mode
 
 ### Via file access
+
 ##### Determine your "currently installed" version
+
 - Is your Nextcloud stuck in maintenance mode and no app can be opened?
-  - **yes:** Choose option 1
-  - **no:** Choose option 2
+    - **yes:** Choose option 1
+    - **no:** Choose option 2
 
 ##### Option 1: Recover from a failed upgrade
+
 1. Open the apps or custom_apps folder where the passwords app is installed
 2. Remove the "passwords" folder an all its contents
 3. Download the supported version for your server from the lists above
@@ -96,6 +118,7 @@ Example: You tried to upgrade from 2020.12.1 _to_ 2021.1.0 and the result of the
     - Example: ```UPDATE `<PREFIX>_appconfig` SET configvalue = '2020.12.1' WHERE `appid` = 'passwords' AND `configkey` = 'installed_version'```
 
 ##### Option 2: Downgrade the app
+
 This option expects the app [occ web](https://apps.nextcloud.com/apps/occweb) to be installed.
 
 1. Run `occ config:app:set passwords installed_version --version 2020.12.1` in Nextcloud with occ web

@@ -543,8 +543,8 @@
                     "altLink": false
                 },
                 "links"      : {
-                    "homepage": "https://git.mdns.eu/nextcloud/passwords-client",
-                    "sources" : "https://git.mdns.eu/nextcloud/passwords-client/tree/master"
+                    "homepage": "https://git.mdns.eu/nextcloud-passwords/passwords-client",
+                    "sources" : "https://git.mdns.eu/nextcloud-passwords/passwords-client/tree/master"
                 },
                 "downloads"  : [
                     {

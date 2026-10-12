@@ -2,7 +2,7 @@
 The CSEv1 keychain is an encrypted string which contains a JSON object with the keys used for the client side encryption.
 
 The CSEv1 keychain is implemented using [libsodium](https://download.libsodium.org/doc/bindings_for_other_languages).
-The standard implementation of the CSEv1 keychain can be found [in the passwords-client package](https://git.mdns.eu/nextcloud/passwords-client/blob/master/src/Encryption/Keychain/CSEv1Keychain.js).
+The standard implementation of the CSEv1 keychain can be found [in the passwords-client package](https://git.mdns.eu/nextcloud-passwords/passwords-client/blob/master/src/Encryption/Keychain/CSEv1Keychain.js).
 
 
 ### Structure

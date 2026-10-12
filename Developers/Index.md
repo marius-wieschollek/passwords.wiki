@@ -2,7 +2,7 @@
 
 ## Contents
 ### [Getting Started](./Getting-Started)
-- [Development Environment](https://git.mdns.eu/nextcloud/passwords/blob/master/CONTRIBUTING.md)
+- [Development Environment](https://git.mdns.eu/nextcloud-passwords/passwords/blob/master/CONTRIBUTING.md)
 - [Working with the API](./Getting-Started/Working-with-the-API)
 - [Sample Data](./Getting-Started/Sample-Data)
 - [List your app](./App-Requirements)
@@ -56,7 +56,7 @@
   - [CSEv1 Encryption](./Encryption/CSEv1Encryption)
   - [SSEv3 Encryption](./Encryption/SSEv3Encryption)
 
-### [Contributing](https://git.mdns.eu/nextcloud/passwords/blob/master/CONTRIBUTING.md)
+### [Contributing](https://git.mdns.eu/nextcloud-passwords/passwords/blob/master/CONTRIBUTING.md)
 - [Verify GIT Commits](./Contributing/Verify-Git-Commits)
 - [Passwords Test Environment](https://test.passwordsapp.org/info.html)
    - [NC 32](https://nc32.passwordsapp.org/info.html)

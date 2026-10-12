@@ -2,7 +2,7 @@
 With the CSEv1 encryption, each property which is marked as encrypted in the api reference is encrypted separately.
 CSEv1 encryption is used for [Passwords](./Password-Api#The-password-object), [Folders](./Folder-Api#The-folder-object) and [Tags](./Tag-Api#The-tag-object).
 
-The standard implementation of the CSEv1 encryption can be found [in the passwords-client package](https://git.mdns.eu/nextcloud/passwords-client/blob/master/src/Encryption/CSEv1Encryption.js).
+The standard implementation of the CSEv1 encryption can be found [in the passwords-client package](https://git.mdns.eu/nextcloud-passwords/passwords-client/blob/master/src/Encryption/CSEv1Encryption.js).
 
 | Object | Encrypted Properties |
 | --- | --- |

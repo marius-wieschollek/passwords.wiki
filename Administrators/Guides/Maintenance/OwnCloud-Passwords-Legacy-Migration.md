@@ -1,4 +1,4 @@
-# Passwords 2020.1.0 and newer no longer support the legacy migration. You need to use [2019.12.1](https://git.mdns.eu/nextcloud/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz) for the migration
+# Passwords 2020.1.0 and newer no longer support the legacy migration. You need to use [2019.12.1](https://git.mdns.eu/nextcloud-passwords/passwords/-/jobs/9150/artifacts/raw/passwords.tar.gz) for the migration
 
 - This guide helps you to migrate fom the [Passwords Legacy](https://github.com/marius-wieschollek/passwords-legacy) app written by Fallon Turner and maintained by Marius Wieschollek.
 - If you did not use the legacy app or want to [start from scratch](#starting-from-scratch), this guide is not relevant for you.
